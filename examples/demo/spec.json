@@ -1,0 +1,16 @@
+{
+  "style": "default",
+  "image": "base.png",
+  "cutout": "base_cut.png",
+  "analysis": "base.json",
+  "position": "center",
+  "headTop": 0.21,
+  "main": "爆款封面/[[一键]]复刻！",
+  "sub": "30秒自然出图",
+  "tags": [
+    {"text": "免费开源", "style": "pill-yellow", "anchor": "right-mid"},
+    {"text": "扔视频就行", "style": "pill-dark", "anchor": "right-low"}
+  ],
+  "effect": {"type": "keyword"},
+  "out": "demo_cover.png"
+}

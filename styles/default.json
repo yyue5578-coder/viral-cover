@@ -1,0 +1,70 @@
+{
+  "name": "default",
+  "description": "默认爆款口播 3:4 封面：原图环境直出 + 人物白描边 + 顶部亮黄优设标题黑（压在头发后） + 底部白色大副标题",
+  "canvas": {
+    "width": 1080,
+    "height": 1440,
+    "margin": 45,
+    "dpr": 2
+  },
+  "shade": {
+    "top": "linear-gradient(180deg,rgba(0,0,0,.08) 0,rgba(0,0,0,0) 16%)",
+    "bottom": "none"
+  },
+  "person": {
+    "headTop": 0.20,
+    "scale": 1.0,
+    "position": "center",
+    "offsetX": 0,
+    "enableCutout": true,
+    "textBehindHead": true,
+    "outline": {
+      "color": "#FFFFFF",
+      "width": 7,
+      "shadowOpacity": 0.4,
+      "shadowBlur": 14,
+      "shadowOffsetY": 10
+    }
+  },
+  "main": {
+    "font": "YSBTH.ttf",
+    "color": "#FDFFA7",
+    "strokeColor": "#2A1D0E",
+    "strokeWidthEm": 0.044,
+    "shadow": "0 4px 0 rgba(40,28,10,.55),0 10px 26px rgba(0,0,0,.55)",
+    "maxSize1": 220,
+    "maxSize2": 180,
+    "minSize": 130,
+    "lineGapEm": -0.0333,
+    "top2": 6,
+    "align": ["L", "R"],
+    "letterSpacing": ".01em",
+    "keywordColor": "#FFFFFF",
+    "italic": false
+  },
+  "sub": {
+    "font": "PMZD.ttf",
+    "color": "#FFFFFF",
+    "strokeColor": "#1C1712",
+    "strokeWidthEm": 0.036,
+    "shadow": "0 4px 0 rgba(0,0,0,.4),0 10px 28px rgba(0,0,0,.55)",
+    "maxSize": 165,
+    "minSize": 110,
+    "bottom": 52,
+    "align": "center",
+    "letterSpacing": ".02em",
+    "pillBg": null
+  },
+  "tag": {
+    "font": "PMZD.ttf",
+    "size": 64,
+    "darkBg": "#17130D",
+    "darkColor": "#FDFFA7",
+    "accentBg": "#FDFFA7",
+    "accentColor": "#17130D",
+    "accentBorder": "#17130D"
+  },
+  "effect": {
+    "color": "#FF3B30"
+  }
+}

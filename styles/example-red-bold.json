@@ -1,0 +1,74 @@
+{
+  "name": "example-red-bold",
+  "description": "示例复刻风格：纯白居中大字 + 炽红关键词高亮 + 底部红底白字胶囊副标题（展示参考图 1:1 拆解产出的 style.json 结构）",
+  "canvas": {
+    "width": 1080,
+    "height": 1440,
+    "margin": 48,
+    "dpr": 2
+  },
+  "shade": {
+    "top": "linear-gradient(180deg,rgba(0,0,0,.22) 0,rgba(0,0,0,0) 24%)",
+    "bottom": "linear-gradient(0deg,rgba(0,0,0,.24) 0,rgba(0,0,0,0) 22%)"
+  },
+  "person": {
+    "headTop": 0.23,
+    "scale": 1.0,
+    "position": "center",
+    "offsetX": 0,
+    "enableCutout": true,
+    "textBehindHead": true,
+    "outline": {
+      "color": "#FFFFFF",
+      "width": 6,
+      "shadowOpacity": 0.35,
+      "shadowBlur": 12,
+      "shadowOffsetY": 8
+    }
+  },
+  "main": {
+    "font": "YSBTH.ttf",
+    "color": "#FFFFFF",
+    "strokeColor": "#18181B",
+    "strokeWidthEm": 0.048,
+    "shadow": "0 5px 0 rgba(0,0,0,.62),0 12px 28px rgba(0,0,0,.55)",
+    "maxSize1": 210,
+    "maxSize2": 172,
+    "minSize": 126,
+    "lineGapEm": 0.02,
+    "top2": 18,
+    "align": ["C", "C"],
+    "letterSpacing": ".02em",
+    "keywordColor": "#FF4D4F",
+    "italic": false
+  },
+  "sub": {
+    "font": "PMZD.ttf",
+    "color": "#FFFFFF",
+    "strokeColor": "#18181B",
+    "strokeWidthEm": 0,
+    "shadow": "none",
+    "maxSize": 88,
+    "minSize": 62,
+    "bottom": 60,
+    "align": "center",
+    "letterSpacing": ".04em",
+    "pillBg": "#E11D48",
+    "pillColor": "#FFFFFF",
+    "pillRadius": 22,
+    "pillPadding": ".22em .62em .26em",
+    "pillBorder": "4px solid #FFFFFF"
+  },
+  "tag": {
+    "font": "PMZD.ttf",
+    "size": 58,
+    "darkBg": "#18181B",
+    "darkColor": "#FFFFFF",
+    "accentBg": "#FF4D4F",
+    "accentColor": "#FFFFFF",
+    "accentBorder": "#18181B"
+  },
+  "effect": {
+    "color": "#FF4D4F"
+  }
+}
